@@ -1,0 +1,18 @@
+# Build folders
+build/
+cmake-build-*/
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
